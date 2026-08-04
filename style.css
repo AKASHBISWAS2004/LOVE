@@ -1,0 +1,1 @@
+body{margin:0;background:#000;color:#fff;display:flex;justify-content:center;align-items:center;height:100vh;overflow:hidden;font-family:Arial}.container{text-align:center}.heart{font-size:90px;animation:pulse 1.5s infinite}@keyframes pulse{50%{transform:scale(1.2)}}canvas{position:fixed;inset:0;z-index:-1}h1{color:#ff66cc}
